@@ -19,6 +19,13 @@ cd && git clone -b openwrt-18.06 https://github.com/izma669/immortalwrt-openwrt 
 
 cd && git clone -b openwrt-21.02 https://github.com/izma669/immortalwrt-openwrt 21.02 && cd 21.02 && ./scripts/feeds update -a && ./scripts/feeds install -a && ./scripts/feeds install -a && make menuconfig
 
+
+24.10
+
+cd && git clone -b openwrt-24.10 https://github.com/izma669/immortalwrt-openwrt 24.10 && cd 24.10 && ./scripts/feeds update -a && ./scripts/feeds install -a && ./scripts/feeds install -a && make menuconfig
+
+
+
 25.12
 
 cd && git clone -b openwrt-25.12 https://github.com/izma669/immortalwrt-openwrt 25.12 && cd 25.12 && ./scripts/feeds update -a && ./scripts/feeds install -a && ./scripts/feeds install -a && make menuconfig
