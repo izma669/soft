@@ -58,6 +58,9 @@ make package/luci-app-nginx-manager/clean
 # 或者更彻底一点
 rm -rf build_dir/target-*/luci-app-nginx-manager
 
+
+
+
 删除配置
 
 rm -rf .config
