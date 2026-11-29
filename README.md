@@ -22,7 +22,7 @@ cd && git clone -b openwrt-21.02 https://github.com/izma669/immortalwrt-openwrt 
 
 21.02-mt798x
 
-cd && git clone -b rework-21.02 https://github.com/izma669/immortalwrt-mt798x-rebase rework-21.02 && cd rework-21.02 && ./scripts/feeds update -a && ./scripts/feeds install -a && ./scripts/feeds install -a && make menuconfig
+cd && git clone -b openwrt-21.02 https://github.com/izma669/immortalwrt-mt798x openwrt-21.02 && cd openwrt-21.02 && ./scripts/feeds update -a && ./scripts/feeds install -a && ./scripts/feeds install -a && make menuconfig
 
 
 
